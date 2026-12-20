@@ -1,3 +1,4 @@
+gitagent_version: 3
 id: 6a7ec9efb40c96830bf0dd69
 name: WS Remediation Agent
 description: Applies the proposed fix and raises a PR
@@ -8,4 +9,26 @@ model:
   top_p: 0.9
 features: []
 tools: []
+tool_configs: []
+managed_agents: []
+response_format: null
 max_iterations: 25
+tool_usage_description: null
+llm_credential_id: null
+additional_model_params: {}
+store_messages: true
+file_output: false
+disable_artifacts: false
+a2a_tools: null
+voice_config: null
+image_output_config: null
+proxy_config: null
+skills_catalog: null
+mcp_resources: null
+mcp_prompts: null
+a2a_card: null
+custom_tags: null
+custom_metadata: null
+llm_region: null
+auto_routing: null
+jev_tool_shortlisting: false
